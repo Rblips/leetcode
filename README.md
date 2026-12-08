@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Rblips/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Rblips/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Rblips/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Rblips/leetcode/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Rblips/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1096-brace-expansion-ii](https://github.com/Rblips/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Rblips/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Rblips/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Rblips/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Rblips/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Rblips/leetcode/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/Rblips/leetcode/tree/master/1096-brace-expansion-ii) |
 ## Quicksort
 |  |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Rblips/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Rblips/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Rblips/leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/Rblips/leetcode/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/Rblips/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Rblips/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Rblips/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
