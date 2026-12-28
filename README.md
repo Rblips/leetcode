@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Rblips/leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Rblips/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Rblips/leetcode/tree/master/0189-rotate-array) |
+| [0672-bulb-switcher-ii](https://github.com/Rblips/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/Rblips/leetcode/tree/master/3525-find-x-value-of-array-ii) |
 | [3870-count-commas-in-range](https://github.com/Rblips/leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rblips/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Rblips/leetcode/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Rblips/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Rblips/leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Rblips/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Rblips/leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Rblips/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Rblips/leetcode/tree/master/1096-brace-expansion-ii) |
 ## Bracket Sequences
 |  |
